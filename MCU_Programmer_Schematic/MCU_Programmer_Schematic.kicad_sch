@@ -1254,160 +1254,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:SMF8V5A"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SMF8V5A"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Diode_SMD:D_SMF"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.vishay.com/doc?85881"
-				(at -1.27 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "200W unidirectional Transil Transient Voltage Suppressor, 8.5Vrwm, SMF"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode TVS voltage suppressor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "D*SMF*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SMF8V5A_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SMF8V5A_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Interface_USB:CP2102N-Axx-xQFN28"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2292,6 +2138,351 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Power_Protection:SP0503BAHT"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 5.715 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SP0503BAHT"
+				(at 5.715 0.635 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-143"
+				(at 5.715 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf"
+				(at 3.175 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "TVS Diode Array, 5.5V Standoff, 3 Channels, SOT-143 package"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "usb esd protection suppression transient"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?143*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SP0503BAHT_0_0"
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "SP0503BAHT_0_1"
+				(rectangle
+					(start -4.445 2.54)
+					(end 4.445 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.302 1.016) (xy -3.302 1.27) (xy -1.905 1.27) (xy -1.778 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 2.54) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 -1.27) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -1.905 0) (xy -3.175 0) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -1.27)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.27) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.27) (xy -0.762 1.27) (xy -0.762 1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 0) (xy -0.635 0) (xy 0 1.27) (xy 0.635 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 1.016) (xy 1.778 1.27) (xy 3.175 1.27) (xy 3.302 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy 1.905 0) (xy 3.175 0) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SP0503BAHT_1_1"
+				(pin passive line
+					(at -2.54 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -2591,6 +2782,16 @@
 		)
 		(uuid "5163274f-8b4c-473d-94ec-4dd6b0659956")
 	)
+	(text "MCU-Loader"
+		(exclude_from_sim no)
+		(at 105.156 128.016 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "60efd1b2-31cb-4591-b099-39181d6935b8")
+	)
 	(text "Bypass Capacitors"
 		(exclude_from_sim no)
 		(at 27.94 93.472 0)
@@ -2601,11 +2802,39 @@
 		)
 		(uuid "7b1f20c3-2e9c-4e73-be2f-263025e5fcf4")
 	)
+	(text "Rev A"
+		(exclude_from_sim no)
+		(at 184.658 131.318 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ae7f6dc3-6505-4d05-964e-7479cede8b0d")
+	)
+	(junction
+		(at 165.1 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "04a71273-579f-4ece-b4b8-8788d5be79af")
+	)
+	(junction
+		(at 96.52 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0ba223b4-b618-437b-aea2-bd0aae13c64f")
+	)
 	(junction
 		(at 34.29 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0d5b1b88-81ea-4a54-94fa-70a77b29ab02")
+	)
+	(junction
+		(at 167.64 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0f502716-2b3b-487b-a2c8-486308236438")
 	)
 	(junction
 		(at 66.04 106.68)
@@ -2620,16 +2849,10 @@
 		(uuid "55ee9666-9601-4a3d-b9d4-4d2445af1a70")
 	)
 	(junction
-		(at 170.18 34.29)
+		(at 99.06 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5a37ff3f-f032-4c5c-84b4-d94fcd6e7933")
-	)
-	(junction
-		(at 111.76 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7b375bf8-f0fa-4781-8445-b4d57e8a289b")
+		(uuid "6dcca28e-b8f3-41d3-9102-23e5b510cdfd")
 	)
 	(junction
 		(at 40.64 106.68)
@@ -2650,18 +2873,6 @@
 		(uuid "b0144e9d-330a-4c29-9e13-e6ee67580de7")
 	)
 	(junction
-		(at 96.52 41.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bc343364-a0ca-46d9-9a48-45c331a1c631")
-	)
-	(junction
-		(at 104.14 46.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e2364f49-1a2b-430f-b592-9951e06c3862")
-	)
-	(junction
 		(at 102.87 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2674,10 +2885,10 @@
 		(uuid "ec04b63f-9bc1-4dd9-bc7f-c95c8c6b1691")
 	)
 	(junction
-		(at 163.83 31.75)
+		(at 101.6 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f0a6e01e-5fa7-4a68-a124-d2a8bfb00b59")
+		(uuid "f7ec7e2a-7727-4b45-9260-6aabe984d9e3")
 	)
 	(no_connect
 		(at 143.51 69.85)
@@ -2690,6 +2901,10 @@
 	(no_connect
 		(at 143.51 72.39)
 		(uuid "2de76854-06af-4ec9-af20-8672ae5f40f4")
+	)
+	(no_connect
+		(at 170.18 35.56)
+		(uuid "30f35e7e-530d-499a-9a14-a3961a1292ef")
 	)
 	(no_connect
 		(at 143.51 74.93)
@@ -2745,16 +2960,6 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 46.99) (xy 118.11 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05a93748-46b6-495b-9236-13d6e33fd96b")
-	)
-	(wire
-		(pts
 			(xy 96.52 41.91) (xy 96.52 55.88)
 		)
 		(stroke
@@ -2795,16 +3000,6 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 24.13) (xy 130.81 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "173b81a4-a864-4ec0-80f4-7995082d24cb")
-	)
-	(wire
-		(pts
 			(xy 30.48 83.82) (xy 44.45 83.82)
 		)
 		(stroke
@@ -2825,6 +3020,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 49.53) (xy 118.11 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "266dad7c-2239-4e90-8513-14d304ca476b")
+	)
+	(wire
+		(pts
 			(xy 143.51 31.75) (xy 148.59 31.75)
 		)
 		(stroke
@@ -2835,13 +3040,13 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 34.29) (xy 181.61 34.29)
+			(xy 165.1 31.75) (xy 181.61 31.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "28988d68-9e74-4e5c-9f7b-ca6736f59e19")
+		(uuid "2b5a8b17-e302-46e8-bce5-172d7279ded6")
 	)
 	(wire
 		(pts
@@ -2865,17 +3070,17 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 49.53) (xy 118.11 49.53)
+			(xy 167.64 34.29) (xy 167.64 35.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4159e333-c4b8-4f83-82ea-d720f3236ca5")
+		(uuid "43ee4464-2be2-4ece-874c-a7eb2d71ab9c")
 	)
 	(wire
 		(pts
-			(xy 156.21 31.75) (xy 163.83 31.75)
+			(xy 156.21 31.75) (xy 165.1 31.75)
 		)
 		(stroke
 			(width 0)
@@ -2925,7 +3130,17 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 34.29) (xy 170.18 34.29)
+			(xy 99.06 46.99) (xy 118.11 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ebaed86-0a70-4798-9822-ac2e6098fa38")
+	)
+	(wire
+		(pts
+			(xy 156.21 34.29) (xy 167.64 34.29)
 		)
 		(stroke
 			(width 0)
@@ -2965,7 +3180,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 49.53) (xy 111.76 49.53)
+			(xy 90.17 49.53) (xy 101.6 49.53)
 		)
 		(stroke
 			(width 0)
@@ -3035,16 +3250,6 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 31.75) (xy 181.61 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "786a2608-33d0-48ee-ab9b-2dc9206f586b")
-	)
-	(wire
-		(pts
 			(xy 143.51 44.45) (xy 147.32 44.45)
 		)
 		(stroke
@@ -3055,7 +3260,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 41.91) (xy 96.52 40.64)
+			(xy 96.52 41.91) (xy 96.52 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3085,17 +3290,17 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 29.21) (xy 181.61 29.21)
+			(xy 167.64 34.29) (xy 181.61 34.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "99d46253-ba46-4db9-9e4a-a488ef8b1aba")
+		(uuid "964888c9-a83a-4c67-982d-e40dd385fbdc")
 	)
 	(wire
 		(pts
-			(xy 163.83 31.75) (xy 163.83 35.56)
+			(xy 165.1 31.75) (xy 165.1 35.56)
 		)
 		(stroke
 			(width 0)
@@ -3105,7 +3310,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 46.99) (xy 104.14 55.88)
+			(xy 99.06 46.99) (xy 99.06 55.88)
 		)
 		(stroke
 			(width 0)
@@ -3155,16 +3360,6 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 24.13) (xy 128.27 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c82210ef-faba-432e-8d32-52219b2bce22")
-	)
-	(wire
-		(pts
 			(xy 113.03 44.45) (xy 118.11 44.45)
 		)
 		(stroke
@@ -3175,7 +3370,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 49.53) (xy 111.76 55.88)
+			(xy 101.6 49.53) (xy 101.6 55.88)
 		)
 		(stroke
 			(width 0)
@@ -3205,7 +3400,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 46.99) (xy 104.14 46.99)
+			(xy 90.17 46.99) (xy 99.06 46.99)
 		)
 		(stroke
 			(width 0)
@@ -3222,16 +3417,6 @@
 			(type default)
 		)
 		(uuid "e61b4be0-529b-4552-8860-bce61153e936")
-	)
-	(wire
-		(pts
-			(xy 170.18 34.29) (xy 170.18 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e70562c5-9870-4635-841e-76b5b26a5796")
 	)
 	(wire
 		(pts
@@ -3252,6 +3437,95 @@
 			(type default)
 		)
 		(uuid "fbccb59f-c9a2-41c1-8fea-bcdbcc90e8a2")
+	)
+	(symbol
+		(lib_id "Power_Protection:SP0503BAHT")
+		(at 167.64 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "007506fb-948c-438f-bf77-cc019759ee84")
+		(property "Reference" "D7"
+			(at 173.99 39.3699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SP0503BAHT"
+			(at 173.99 41.9099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-143"
+			(at 173.355 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf"
+			(at 170.815 37.465 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS Diode Array, 5.5V Standoff, 3 Channels, SOT-143 package"
+			(at 167.64 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "42c17625-5e7c-47b7-b4f8-625a7a84b795")
+		)
+		(pin "1"
+			(uuid "457c41f0-5894-46e1-a1e5-e0827ff92c67")
+		)
+		(pin "3"
+			(uuid "b10cae36-f628-4886-8d29-64e5263c1eb6")
+		)
+		(pin "4"
+			(uuid "d6f8ba9d-2f21-4bcf-95f2-6ffd9a2497d2")
+		)
+		(instances
+			(project "MCU_Programmer_Schematic"
+				(path "/e5bcec5a-814c-46dc-9752-013bc04e223c"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -3444,7 +3718,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical"
 			(at 157.48 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -3570,8 +3844,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMF8V5A")
-		(at 170.18 39.37 270)
+		(lib_id "power:GND")
+		(at 167.64 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3579,20 +3853,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "21d05b34-ff1e-4362-9a38-ba247a6df160")
-		(property "Reference" "D5"
-			(at 166.878 36.83 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SP0503BAHTG"
-			(at 172.72 40.6399 90)
+		(fields_autoplaced yes)
+		(uuid "1612bcf3-0e43-4147-99d8-ef7d4ef54ed6")
+		(property "Reference" "#PWR023"
+			(at 167.64 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3600,11 +3864,20 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 167.64 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "Footprint" ""
-			(at 165.1 39.37 0)
+			(at 167.64 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3615,7 +3888,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 38.1 0)
+			(at 167.64 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3625,8 +3898,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 170.18 39.37 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 167.64 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3637,15 +3910,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9f0b6aa4-4359-462a-b9ab-43478621c383")
-		)
-		(pin "2"
-			(uuid "e6602b68-cc32-4d0d-911d-3d237b225732")
+			(uuid "633af824-9fb6-4072-9b7e-639187840318")
 		)
 		(instances
 			(project "MCU_Programmer_Schematic"
 				(path "/e5bcec5a-814c-46dc-9752-013bc04e223c"
-					(reference "D5")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -3653,7 +3923,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 173.99 29.21 0)
+		(at 181.61 29.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3663,7 +3933,7 @@
 		(dnp no)
 		(uuid "2bd63f3d-73f6-4c48-843b-3ed9f1678758")
 		(property "Reference" "#PWR019"
-			(at 173.99 33.02 0)
+			(at 181.61 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3674,7 +3944,7 @@
 			)
 		)
 		(property "Value" "VOUT"
-			(at 172.212 25.654 0)
+			(at 179.832 25.654 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3684,7 +3954,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 29.21 0)
+			(at 181.61 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3695,7 +3965,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 29.21 0)
+			(at 181.61 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3706,7 +3976,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 173.99 29.21 0)
+			(at 181.61 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3723,166 +3993,6 @@
 			(project "MCU_Programmer_Schematic"
 				(path "/e5bcec5a-814c-46dc-9752-013bc04e223c"
 					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 111.76 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2f269268-a5f3-4258-b37d-4879ad9dea44")
-		(property "Reference" "#PWR08"
-			(at 111.76 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 111.76 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 111.76 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 111.76 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0dd735e8-db5a-4067-9f90-c8a83d4c3e3e")
-		)
-		(instances
-			(project "MCU_Programmer_Schematic"
-				(path "/e5bcec5a-814c-46dc-9752-013bc04e223c"
-					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:SMF8V5A")
-		(at 111.76 59.69 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "35f25abb-f837-4d8e-b0cc-c61e6d10fea3")
-		(property "Reference" "D3"
-			(at 108.458 57.15 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SP0503BAHTG"
-			(at 114.3 60.9599 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 106.68 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 111.76 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0e959552-cb20-40cc-b83e-04fbbf7fa317")
-		)
-		(pin "2"
-			(uuid "e4ec2fd0-3e8a-46fa-b204-4e648d0e01ab")
-		)
-		(instances
-			(project "MCU_Programmer_Schematic"
-				(path "/e5bcec5a-814c-46dc-9752-013bc04e223c"
-					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -3921,7 +4031,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 41.6052 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -3970,84 +4080,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 104.14 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "52f238dc-30fb-4bfc-9c99-89abf6e17fd9")
-		(property "Reference" "#PWR07"
-			(at 104.14 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 104.14 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 104.14 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 104.14 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 104.14 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f21251fa-27a4-40f8-87ac-8c2ea6735636")
-		)
-		(instances
-			(project "MCU_Programmer_Schematic"
-				(path "/e5bcec5a-814c-46dc-9752-013bc04e223c"
-					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:USB_A")
 		(at 82.55 46.99 0)
 		(unit 1)
@@ -4079,7 +4111,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_USB:USB_A_Kycon_KUSBX-AS1N-B_Horizontal"
 			(at 86.36 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4169,7 +4201,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 30.1752 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -4218,88 +4250,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMF8V5A")
-		(at 96.52 59.69 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "65a28c5a-6502-4ebf-a2a6-c8da85229517")
-		(property "Reference" "D1"
-			(at 93.218 57.15 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SP0503BAHTG"
-			(at 99.06 60.9599 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 91.44 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 96.52 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "698a00d2-db38-4a2d-822f-ca6fc7e203e6")
-		)
-		(pin "2"
-			(uuid "19bf54af-13cc-4c68-86b7-3024385bb888")
-		)
-		(instances
-			(project "MCU_Programmer_Schematic"
-				(path "/e5bcec5a-814c-46dc-9752-013bc04e223c"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 40.64 106.68 0)
 		(unit 1)
@@ -4334,7 +4284,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 45.72 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -4381,7 +4331,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 128.27 24.13 0)
+		(at 128.27 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4391,7 +4341,7 @@
 		(dnp no)
 		(uuid "688d7194-8485-444e-bce9-9e78ab2331a1")
 		(property "Reference" "#PWR09"
-			(at 128.27 27.94 0)
+			(at 128.27 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4402,7 +4352,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 126.492 20.574 0)
+			(at 126.492 23.114 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4412,7 +4362,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 128.27 24.13 0)
+			(at 128.27 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4423,7 +4373,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 24.13 0)
+			(at 128.27 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4434,7 +4384,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 128.27 24.13 0)
+			(at 128.27 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4646,7 +4596,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x04_P1.00mm_Vertical"
 			(at 186.69 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -4734,7 +4684,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 117.856 24.384 90)
 			(hide yes)
 			(show_name no)
@@ -4784,7 +4734,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 130.81 24.13 0)
+		(at 130.81 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4794,7 +4744,7 @@
 		(dnp no)
 		(uuid "704e13f1-1e4f-41eb-8dca-4389df1b42ab")
 		(property "Reference" "#PWR012"
-			(at 130.81 27.94 0)
+			(at 130.81 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4805,7 +4755,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 132.334 20.574 0)
+			(at 132.334 23.114 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4815,7 +4765,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 130.81 24.13 0)
+			(at 130.81 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4826,7 +4776,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 24.13 0)
+			(at 130.81 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4837,7 +4787,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 130.81 24.13 0)
+			(at 130.81 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5056,7 +5006,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 103.886 23.114 90)
 			(hide yes)
 			(show_name no)
@@ -5293,7 +5243,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 72.0852 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -5421,167 +5371,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 170.18 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "89c8fb7c-2c6a-42aa-b7ce-af05f26dae24")
-		(property "Reference" "#PWR017"
-			(at 170.18 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 170.18 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 170.18 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.18 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 170.18 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "87e8eba8-dffc-46e2-acd7-74fd767c2af1")
-		)
-		(instances
-			(project "MCU_Programmer_Schematic"
-				(path "/e5bcec5a-814c-46dc-9752-013bc04e223c"
-					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:SMF8V5A")
-		(at 104.14 59.69 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8c208f5e-1a05-4b8c-b6df-ef55ab2bf12c")
-		(property "Reference" "D2"
-			(at 100.838 57.15 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SP0503BAHTG"
-			(at 106.68 60.9599 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 99.06 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 104.14 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 104.14 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "da332780-a736-4009-b414-6551595e2f45")
-		)
-		(pin "2"
-			(uuid "b32cf33d-52ca-4cc9-9866-e984c4145b15")
-		)
-		(instances
-			(project "MCU_Programmer_Schematic"
-				(path "/e5bcec5a-814c-46dc-9752-013bc04e223c"
-					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 96.52 63.5 0)
+		(at 99.06 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5592,7 +5382,7 @@
 		(fields_autoplaced yes)
 		(uuid "b41fe4a6-cd46-4100-a56a-3e095db6989e")
 		(property "Reference" "#PWR06"
-			(at 96.52 69.85 0)
+			(at 99.06 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5603,7 +5393,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 96.52 68.58 0)
+			(at 99.06 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5613,7 +5403,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 96.52 63.5 0)
+			(at 99.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5624,7 +5414,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 63.5 0)
+			(at 99.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5635,7 +5425,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 96.52 63.5 0)
+			(at 99.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5652,166 +5442,6 @@
 			(project "MCU_Programmer_Schematic"
 				(path "/e5bcec5a-814c-46dc-9752-013bc04e223c"
 					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:SMF8V5A")
-		(at 163.83 39.37 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ba5bb1b4-ada5-406f-a89b-5041e3e3ad0d")
-		(property "Reference" "D4"
-			(at 160.528 36.83 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SP0503BAHTG"
-			(at 166.37 40.6399 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 158.75 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 163.83 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 163.83 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b4f5a948-9d80-4e93-90de-2fde3da656d2")
-		)
-		(pin "2"
-			(uuid "2528ce2d-14a3-450f-8aff-787df4d527ab")
-		)
-		(instances
-			(project "MCU_Programmer_Schematic"
-				(path "/e5bcec5a-814c-46dc-9752-013bc04e223c"
-					(reference "D4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 163.83 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c22a1f1e-6112-453e-9bc7-e9167b5e38f5")
-		(property "Reference" "#PWR016"
-			(at 163.83 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 163.83 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 163.83 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 163.83 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 163.83 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b97ad544-05bb-4d91-8110-4c0252dc36aa")
-		)
-		(instances
-			(project "MCU_Programmer_Schematic"
-				(path "/e5bcec5a-814c-46dc-9752-013bc04e223c"
-					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -5851,7 +5481,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 103.886 33.274 90)
 			(hide yes)
 			(show_name no)
@@ -5931,7 +5561,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm_NumberLabels"
 			(at 44.45 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -6083,6 +5713,95 @@
 		)
 	)
 	(symbol
+		(lib_id "Power_Protection:SP0503BAHT")
+		(at 99.06 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cfa41e5b-b945-49e3-a014-4993b0f8f469")
+		(property "Reference" "D6"
+			(at 105.41 59.6899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SP0503BAHT"
+			(at 105.41 62.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-143"
+			(at 104.775 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf"
+			(at 102.235 57.785 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS Diode Array, 5.5V Standoff, 3 Channels, SOT-143 package"
+			(at 99.06 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1cd0f273-9780-4cbd-9505-4f3d72d55cb2")
+		)
+		(pin "1"
+			(uuid "368e9422-1bb8-474b-b996-3baa4e0c01a5")
+		)
+		(pin "3"
+			(uuid "ede13b55-7345-4cee-8307-3925639fe9ea")
+		)
+		(pin "4"
+			(uuid "47ea934c-3694-423e-a898-6b4f926a1453")
+		)
+		(instances
+			(project "MCU_Programmer_Schematic"
+				(path "/e5bcec5a-814c-46dc-9752-013bc04e223c"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 175.26 43.18 0)
 		(unit 1)
@@ -6191,7 +5910,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 152.654 33.274 90)
 			(hide yes)
 			(show_name no)
@@ -6350,7 +6069,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 61.9252 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -6429,7 +6148,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 152.654 30.734 90)
 			(hide yes)
 			(show_name no)
@@ -6479,7 +6198,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 96.52 40.64 0)
+		(at 96.52 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6490,7 +6209,7 @@
 		(fields_autoplaced yes)
 		(uuid "f0dfe3b2-0788-4415-9c90-351469d8f5c8")
 		(property "Reference" "#PWR03"
-			(at 96.52 44.45 0)
+			(at 96.52 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6501,7 +6220,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 96.52 35.56 0)
+			(at 96.52 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6511,7 +6230,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 96.52 40.64 0)
+			(at 96.52 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6522,7 +6241,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 40.64 0)
+			(at 96.52 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6533,7 +6252,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 96.52 40.64 0)
+			(at 96.52 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6590,7 +6309,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 76.2 106.68 0)
 			(hide yes)
 			(show_name no)
